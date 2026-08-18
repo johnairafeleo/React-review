@@ -6,20 +6,20 @@ type User = {
   email: string;
 };
 
-const UserList = [
+const UserList: User[] = [
   { id: 1, name: 'John Doe', email: 'john@example.com' },
   { id: 2, name: 'Jane Doe', email: 'jane@example.com' },
   { id: 3, name: 'Bob Smith', email: 'bob@example.com' },
 ];
 
-const NewUser = {
+const NewUser: User = {
   id: 4,
   name: 'Alice Johnson',
   email: 'alice@example.com',
 };
 
 export default function App() {
-  const [users, setUsers] = useState<User[]>(UserList);
+  const [users, setUsers] = useState(UserList);
 
   useEffect(() => {
     const timeoutId = setTimeout(() => {
